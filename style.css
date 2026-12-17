@@ -1,0 +1,51 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #1c202c;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.clock {
+    color: #76edc5;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 100px;
+    font-weight: 300;
+
+    letter-spacing: 8px;
+
+    display: flex;
+    align-items: baseline;
+}
+
+
+#ampm {
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-left: 5px;
+}
+
+@media (max-width: 600px) {
+
+    .clock {
+        font-size: 40px;
+        letter-spacing: 3px;
+    }
+
+    #ampm {
+        font-size: 14px;
+    }
+}
